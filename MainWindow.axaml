@@ -1,0 +1,111 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="calk.MainWindow"
+        Background="#BFAE7B"
+        Title="Калькулятор">
+
+        <Grid RowDefinitions="80,*,*,*,*"
+          ColumnDefinitions="*,*,*,*"
+          Margin="10">
+        <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="4"
+                   x:Name="Display"
+                   Text="0"
+                   FontSize="50"
+                   Foreground = "#192887"
+                   FontWeight="Bold"
+                   FontFamily = "Comic Sans MS"
+                   HorizontalAlignment="Right"
+                   VerticalAlignment="Center" 
+                   Margin="0,0,10,0" />
+
+
+        <Button Grid.Row="1" Grid.Column="0" 
+        FontFamily = "Comic Sans MS"
+        Content="7" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="1" Grid.Column="1" 
+        FontFamily = "Comic Sans MS"
+        Content="8" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="1" Grid.Column="2" 
+        Content="9" FontSize="22" Margin="4" 
+        FontFamily = "Comic Sans MS"
+        Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="2" Grid.Column="0" 
+        FontFamily = "Comic Sans MS"
+        Content="4" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="2" Grid.Column="1" 
+        FontFamily = "Comic Sans MS"
+        Content="5" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="2" Grid.Column="2" 
+        FontFamily = "Comic Sans MS"
+        Content="6" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="3" Grid.Column="0" 
+        FontFamily = "Comic Sans MS"
+        Content="1" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="3" Grid.Column="1" 
+        FontFamily = "Comic Sans MS"
+        Content="2" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        <Button Grid.Row="3" Grid.Column="2" 
+        FontFamily = "Comic Sans MS"
+        Content="3" FontSize="22" Margin="4" Background="DarkOrange" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+
+        <Button Grid.Row="1" Grid.Column="3" 
+        FontFamily = "Comic Sans MS"
+        Content="+" FontSize="22" Margin="4" Background="#FF005D" Foreground="#0400FF" FontWeight="Bold"
+        Click="Prinat_" />
+
+        <Button Grid.Row="2" Grid.Column="3" 
+        FontFamily = "Comic Sans MS"
+        Content="-" FontSize="22" Margin="4" Background="#FF005D" Foreground="#0400FF" FontWeight="Bold"
+        Click="Prinat_" />
+
+        <Button Grid.Row="3" Grid.Column="3" 
+        FontFamily = "Comic Sans MS"
+        Content="/" FontSize="22" Margin="4" Background="#FF005D" Foreground="#0400FF" FontWeight="Bold"
+        Click="Prinat_" />
+
+        <Button Grid.Row="4" Grid.Column="3" 
+        FontFamily = "Comic Sans MS"
+        Content="*" FontSize="22" Margin="4" Background="#FF005D" Foreground="#0400FF" FontWeight="Bold"
+        Click="Prinat_" />
+
+
+        <Button Grid.Row="4" Grid.Column="2" 
+        Content="=" FontSize="22" Margin="4" Background="#FF005D" Foreground="#0400FF" FontWeight="Bold"
+        Click="Matematica" />
+
+        <Button Grid.Row="4" Grid.Column="1" 
+        FontFamily = "Comic Sans MS"
+        Content="0" FontSize="22" Margin="4" Background="#FFD900" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+
+        <Button Grid.Row="4" Grid.Column="0" 
+        FontFamily = "Comic Sans MS"
+        Content="," FontSize="22" Margin="4" Background="#FF005D" Foreground="#0400FF" FontWeight="Bold"
+        Click="Vvod_4sla" />
+
+        </Grid>
+
+    
+</Window>
